@@ -1,5 +1,5 @@
 .header {
-  background: #132f40;
+  background: #fffff0;
   padding: 6px 0;
   position: fixed;
   width: 100%;
@@ -7,7 +7,7 @@
   z-index: 10;
 
   @include media(desktop) {
-    padding: 2px 0;
+    padding: 8px 0;
   }
 }
 
@@ -40,16 +40,16 @@
   @include media(desktop) {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 50px;
   }
 }
 
 .nav-list-link {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 600;
-  font-size: 20px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
   line-height: 1.5;
-  color: #fff;
+  color: #020513;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -73,9 +73,11 @@
 }
 
 .menu-icon {
+  fill: #020513;
 }
 
 .close-icon {
+  stroke: #020513;
 }
 
 .close-btn {
