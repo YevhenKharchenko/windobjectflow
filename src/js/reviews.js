@@ -1,16 +1,16 @@
 import Swiper from 'swiper';
 import 'swiper/css/bundle';
 
-let gallerySwiper;
+let reviewsSwiper;
 
-gallerySwiper = new Swiper('.gallery-swiper-container', {
+reviewsSwiper = new Swiper('.reviews-swiper-container', {
   direction: 'horizontal',
   loop: false,
   centeredSlides: true,
   grabCursor: true,
   slidesPerView: 1,
   initialSlide: 0,
-  spaceBetween: 24,
+  spaceBetween: 16,
   grabCursor: true,
   allowTouchMove: true,
   speed: 500,
@@ -25,7 +25,7 @@ gallerySwiper = new Swiper('.gallery-swiper-container', {
   },
   on: {
     init: () => {
-      document.querySelector('.gallery-swiper-container').classList.add('show');
+      document.querySelector('.reviews-swiper-container').classList.add('show');
     },
   },
 });
